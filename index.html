@@ -62,8 +62,9 @@
                 <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-indigo-900 dark:text-white">Suaramu Didengar, Aspirasimu Ditindaklanjuti.</h1>
                 <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">Wadah komunikasi dua arah antara warga sekolah dan pimpinan SMANLIBELS untuk menyampaikan aspirasi, ide, keluhan, apresiasi, serta permintaan bantuan secara <strong>aman dan tertib</strong>.</p>
                 <div class="flex flex-wrap gap-3">
-                    <button onclick="startForm('Siswa')" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-md">🎒 Saluran Siswa</button>
-                    <button onclick="startForm('Guru & Karyawan')" class="px-5 py-3 rounded-xl bg-white hover:bg-indigo-50 dark:bg-slate-800 border border-indigo-200 dark:border-slate-600 text-indigo-700 dark:text-indigo-300 text-sm font-bold">👩‍🏫 Saluran Guru &amp; Karyawan</button>
+                    <button onclick="startForm('Siswa')" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-md">🎒 Siswa</button>
+                    <button onclick="startForm('Orang Tua / Wali')" class="px-5 py-3 rounded-xl bg-white hover:bg-indigo-50 dark:bg-slate-800 border border-indigo-200 dark:border-slate-600 text-indigo-700 dark:text-indigo-300 text-sm font-bold">👨‍👩‍👧 Orang Tua / Wali</button>
+                    <button onclick="startForm('Guru, Karyawan & Warga Sekolah')" class="px-5 py-3 rounded-xl bg-white hover:bg-indigo-50 dark:bg-slate-800 border border-indigo-200 dark:border-slate-600 text-indigo-700 dark:text-indigo-300 text-sm font-bold">👩‍🏫 Guru, Karyawan &amp; Warga Sekolah</button>
                 </div>
             </div>
             <div class="lg:col-span-5 grid grid-cols-2 gap-3">
@@ -75,12 +76,15 @@
         </div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <button onclick="startForm('Siswa')" class="text-left bg-white dark:bg-slate-900 rounded-3xl border border-indigo-100 dark:border-slate-800 p-6 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
             <div class="flex items-center gap-4"><span class="text-4xl">🎒</span><div><h2 class="text-lg font-extrabold">Saluran Siswa</h2><p class="text-sm text-slate-500 dark:text-slate-400">Usulan kegiatan, fasilitas, pembelajaran, OSIS, ide kreatif, hingga permintaan bantuan ke Guru BK.</p></div></div>
         </button>
-        <button onclick="startForm('Guru & Karyawan')" class="text-left bg-white dark:bg-slate-900 rounded-3xl border border-indigo-100 dark:border-slate-800 p-6 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
-            <div class="flex items-center gap-4"><span class="text-4xl">👩‍🏫</span><div><h2 class="text-lg font-extrabold">Saluran Guru &amp; Karyawan</h2><p class="text-sm text-slate-500 dark:text-slate-400">Masukan kebijakan, sarana kerja, administrasi, kesejahteraan, inovasi pembelajaran, dan apresiasi rekan kerja.</p></div></div>
+        <button onclick="startForm('Orang Tua / Wali')" class="text-left bg-white dark:bg-slate-900 rounded-3xl border border-indigo-100 dark:border-slate-800 p-6 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
+            <div class="flex items-center gap-4"><span class="text-4xl">👨‍👩‍👧</span><div><h2 class="text-lg font-extrabold">Saluran Orang Tua / Wali</h2><p class="text-sm text-slate-500 dark:text-slate-400">Komunikasi dengan sekolah, perkembangan anak, layanan, kegiatan, serta perlindungan dan keamanan anak.</p></div></div>
+        </button>
+        <button onclick="startForm('Guru, Karyawan & Warga Sekolah')" class="text-left bg-white dark:bg-slate-900 rounded-3xl border border-indigo-100 dark:border-slate-800 p-6 shadow-sm hover:shadow-md hover:border-indigo-300 transition">
+            <div class="flex items-center gap-4"><span class="text-4xl">👩‍🏫</span><div><h2 class="text-lg font-extrabold">Saluran Guru, Karyawan &amp; Warga Sekolah</h2><p class="text-sm text-slate-500 dark:text-slate-400">Masukan kebijakan, sarana kerja, administrasi, kesejahteraan, lingkungan sekolah, inovasi, dan apresiasi.</p></div></div>
         </button>
     </div>
 
@@ -122,9 +126,10 @@
             <!-- 1. Saluran -->
             <div>
                 <h3 class="text-sm font-bold mb-2">1. Saya menyampaikan sebagai *</h3>
-                <div class="grid grid-cols-2 gap-3">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <button type="button" data-channel="Siswa" onclick="setChannel('Siswa')" class="ch-btn p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-left"><span class="text-2xl">🎒</span><span class="block font-bold text-sm mt-1">Siswa</span></button>
-                    <button type="button" data-channel="Guru & Karyawan" onclick="setChannel('Guru & Karyawan')" class="ch-btn p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-left"><span class="text-2xl">👩‍🏫</span><span class="block font-bold text-sm mt-1">Guru &amp; Karyawan</span></button>
+                    <button type="button" data-channel="Orang Tua / Wali" onclick="setChannel('Orang Tua / Wali')" class="ch-btn p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-left"><span class="text-2xl">👨‍👩‍👧</span><span class="block font-bold text-sm mt-1">Orang Tua / Wali</span></button>
+                    <button type="button" data-channel="Guru, Karyawan & Warga Sekolah" onclick="setChannel('Guru, Karyawan & Warga Sekolah')" class="ch-btn p-4 rounded-2xl border border-slate-200 dark:border-slate-700 text-left"><span class="text-2xl">👩‍🏫</span><span class="block font-bold text-sm mt-1">Guru, Karyawan &amp; Warga Sekolah</span></button>
                 </div>
             </div>
             <!-- 2. Jenis -->
@@ -218,7 +223,7 @@
         <p class="text-sm text-rose-50 mt-2 leading-relaxed">Untuk perundungan, kekerasan atau ancaman, diskriminasi, dan masalah keamanan. <strong>Portal ini bukan satu-satunya jalur.</strong> Dalam keadaan mendesak, segera cari bantuan langsung—jangan menunggu balasan portal.</p>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="card"><h3 class="font-extrabold">🧑‍🏫 Guru BK</h3><p class="txt">Datangi Ruang BK pada jam sekolah. Guru BK siap mendengarkan dan menjaga kerahasiaanmu.</p></div>
+        <div class="card"><h3 class="font-extrabold">🧑‍🏫 Guru BK</h3><p class="txt">Datangi Ruang BK pada jam sekolah. Guru BK siap mendengarkan dan menjaga kerahasiaanmu. Orang tua/wali juga dapat membuat janji temu dengan Guru BK.</p></div>
         <div class="card"><h3 class="font-extrabold">🏫 Wali Kelas</h3><p class="txt">Sampaikan langsung kepada wali kelasmu, atau minta ditemani teman yang kamu percaya.</p></div>
         <div class="card"><h3 class="font-extrabold">🛡️ TPPK Sekolah</h3><p class="txt">Tim Pencegahan dan Penanganan Kekerasan menangani laporan kekerasan di lingkungan sekolah, termasuk yang dialami guru dan karyawan.</p></div>
         <div class="card"><h3 class="font-extrabold">🤝 Orang Dewasa Tepercaya</h3><p class="txt">Orang tua, wali, atau pimpinan sekolah. Kamu tidak harus menghadapinya sendirian.</p></div>
@@ -229,7 +234,8 @@
         <p class="txt">Ingin melapor secara tertulis? Laporan Bantuan &amp; Perlindungan hanya dibuka oleh pimpinan yang berwenang dan tidak pernah dipublikasikan.</p>
         <div class="flex flex-wrap justify-center gap-3 mt-3">
             <button onclick="startForm('Siswa','Bantuan & Perlindungan')" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold">Lapor sebagai Siswa</button>
-            <button onclick="startForm('Guru & Karyawan','Bantuan & Perlindungan')" class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-rose-300 text-rose-700 dark:text-rose-300 text-sm font-bold">Lapor sebagai Guru/Karyawan</button>
+            <button onclick="startForm('Orang Tua / Wali','Bantuan & Perlindungan')" class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-rose-300 text-rose-700 dark:text-rose-300 text-sm font-bold">Lapor sebagai Orang Tua / Wali</button>
+            <button onclick="startForm('Guru, Karyawan & Warga Sekolah','Bantuan & Perlindungan')" class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-rose-300 text-rose-700 dark:text-rose-300 text-sm font-bold">Lapor sebagai Guru / Karyawan / Warga Sekolah</button>
         </div>
     </div>
 </section>
@@ -244,7 +250,7 @@
         </div>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="card"><h3 class="font-extrabold mb-2">Siapa yang mengelola?</h3><p class="txt">Aspirasi diterima dan ditindaklanjuti oleh Kepala Sekolah serta Wakasek Kurikulum, Kesiswaan, Sarana Prasarana, dan Humas, dibantu Pengelola Sistem portal. Bila perlu, aspirasi diteruskan kepada Guru BK, Pembina OSIS, TPPK, atau Tata Usaha. Laporan Bantuan &amp; Perlindungan hanya dibuka oleh Kepala Sekolah, Wakasek Kesiswaan (untuk laporan siswa), dan Pengelola Sistem.</p></div>
+        <div class="card"><h3 class="font-extrabold mb-2">Siapa yang mengelola?</h3><p class="txt">Portal ini terbuka untuk siswa, orang tua/wali, serta guru, karyawan, dan warga sekolah. Aspirasi diterima dan ditindaklanjuti oleh Kepala Sekolah serta Wakasek Kurikulum, Kesiswaan, Sarana Prasarana, dan Humas, dibantu Pengelola Sistem portal. Bila perlu, aspirasi diteruskan kepada Guru BK, Pembina OSIS, TPPK, atau Tata Usaha. Laporan Bantuan &amp; Perlindungan hanya dibuka oleh Kepala Sekolah, Wakasek Kesiswaan (untuk laporan siswa dan orang tua/wali), dan Pengelola Sistem.</p></div>
         <div class="card"><h3 class="font-extrabold mb-2">Alur tindak lanjut</h3>
             <ol class="txt list-decimal pl-5 space-y-1"><li><strong>Diterima</strong> — masuk ke sistem sekolah.</li><li><strong>Ditelaah</strong> — diperiksa pimpinan.</li><li><strong>Ditindaklanjuti</strong> — diteruskan ke pihak terkait.</li><li><strong>Selesai</strong> — hasilnya disampaikan.</li><li><strong>Belum dapat direalisasikan</strong> — disertai alasan.</li></ol></div>
     </div>
@@ -317,7 +323,14 @@ const TOPICS = {
         'Bantuan & Perlindungan': ['Perundungan (bullying)', 'Kekerasan atau ancaman', 'Diskriminasi', 'Masalah keamanan dan kenyamanan', 'Permintaan bantuan kepada Guru BK'],
         'Apresiasi': ['Apresiasi untuk guru', 'Apresiasi untuk karyawan', 'Apresiasi untuk teman / OSIS', 'Apresiasi program sekolah']
     },
-    'Guru & Karyawan': {
+    'Orang Tua / Wali': {
+        'Aspirasi & Usulan': ['Komunikasi sekolah dengan orang tua', 'Kegiatan dan program sekolah', 'Fasilitas dan sarana prasarana', 'Pembelajaran dan perkembangan anak', 'Keterlibatan / kemitraan orang tua'],
+        'Keluhan': ['Layanan administrasi sekolah', 'Pembelajaran dan penilaian', 'Kedisiplinan dan tata tertib', 'Kebersihan, keamanan, dan kenyamanan', 'Informasi dan komunikasi dari sekolah'],
+        'Ide & Inovasi': ['Program kemitraan orang tua', 'Ide kegiatan siswa', 'Inovasi layanan digital sekolah', 'Sekolah ramah anak dan ramah lingkungan'],
+        'Bantuan & Perlindungan': ['Perundungan yang dialami anak', 'Kekerasan atau ancaman terhadap anak', 'Diskriminasi', 'Keamanan dan keselamatan anak di sekolah', 'Permintaan pendampingan Guru BK'],
+        'Apresiasi': ['Apresiasi untuk guru / wali kelas', 'Apresiasi untuk karyawan', 'Apresiasi program sekolah']
+    },
+    'Guru, Karyawan & Warga Sekolah': {
         'Aspirasi & Usulan': ['Kebijakan dan program sekolah', 'Pengembangan kompetensi / diklat', 'Sarana prasarana dan alat kerja', 'Kurikulum dan pembelajaran', 'Kegiatan dan kepanitiaan sekolah'],
         'Keluhan': ['Pembagian tugas dan beban kerja', 'Administrasi dan kepegawaian', 'Sarana prasarana', 'Layanan dan komunikasi internal', 'Kesejahteraan dan lingkungan kerja'],
         'Ide & Inovasi': ['Inovasi pembelajaran', 'Digitalisasi layanan sekolah', 'Penguatan program unggulan', 'Ecopreneur dan sekolah ramah lingkungan'],
@@ -403,7 +416,7 @@ async function loadPublic() {
 }
 function renderAnswered() {
     if (!publicCache) return;
-    $('ans-filter').innerHTML = ['Semua', 'Siswa', 'Guru & Karyawan'].map(f => `<button onclick="ansFilter='${f}'; renderAnswered()" class="px-3.5 py-1.5 rounded-full text-xs font-bold ${ansFilter === f ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${f}</button>`).join('');
+    $('ans-filter').innerHTML = ['Semua', 'Siswa', 'Orang Tua / Wali', 'Guru, Karyawan & Warga Sekolah'].map(f => `<button onclick="ansFilter='${f}'; renderAnswered()" class="px-3.5 py-1.5 rounded-full text-xs font-bold ${ansFilter === f ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${f}</button>`).join('');
     const list = publicCache.answered.filter(a => ansFilter === 'Semua' || a.channel === ansFilter);
     $('ans-list').innerHTML = list.length ? list.map(answeredCard).join('') : '<p class="text-sm text-slate-400">Belum ada data untuk ditampilkan.</p>';
 }
@@ -417,9 +430,10 @@ function startForm(ch, k) {
 function setChannel(ch) {
     channel = ch;
     document.querySelectorAll('.ch-btn').forEach(b => b.classList.toggle('tile-on', b.dataset.channel === ch));
-    const siswa = ch === 'Siswa';
-    $('lbl-unit').textContent = siswa ? 'Kelas (opsional)' : 'Unit / jabatan (opsional)';
-    $('f-unit').placeholder = siswa ? 'Contoh: XI-3' : 'Contoh: Guru Fisika / Staf TU';
+    const U = { 'Siswa': ['Kelas (opsional)', 'Contoh: XI-3'],
+                'Orang Tua / Wali': ['Nama & kelas anak (opsional)', 'Contoh: Orang tua dari Raka, XI-3'],
+                'Guru, Karyawan & Warga Sekolah': ['Unit / jabatan / peran (opsional)', 'Contoh: Guru Fisika / Staf TU / Satpam / Komite'] }[ch];
+    $('lbl-unit').textContent = U[0]; $('f-unit').placeholder = U[1];
     fillTopics();
 }
 function setKind(k) {
@@ -461,7 +475,7 @@ function readFile(file) {
 }
 async function submitForm(e) {
     e.preventDefault();
-    if (!channel) return toast('Pilih saluran: Siswa atau Guru & Karyawan.', 'error');
+    if (!channel) return toast('Pilih Anda menyampaikan sebagai siapa.', 'error');
     if (!kind) return toast('Pilih jenis aspirasi terlebih dahulu.', 'error');
     const btn = $('btn-submit'); btn.disabled = true; btn.textContent = 'Mengirim...';
     try {
