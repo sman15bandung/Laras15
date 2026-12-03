@@ -214,7 +214,7 @@ const API_URL = 'https://script.google.com/macros/s/AKfycbzAU6CEsuFy47y2CE5cifhx
 const ADMINS = { KEPSEK: 'Kepala Sekolah', WAKA_KUR: 'Wakasek Kurikulum', WAKA_KES: 'Wakasek Kesiswaan', WAKA_SAR: 'Wakasek Sarana Prasarana', WAKA_HUM: 'Wakasek Humas', PENGELOLA: 'Pengelola Sistem' };
 const TECH_KEY = 'PENGELOLA';
 let tech = null;
-const CHANNELS = ['Siswa', 'Guru & Karyawan'];
+const CHANNELS = ['Siswa', 'Orang Tua / Wali', 'Guru, Karyawan & Warga Sekolah'];
 const KINDS = ['Aspirasi & Usulan', 'Keluhan', 'Ide & Inovasi', 'Bantuan & Perlindungan', 'Apresiasi'];
 const SENSITIVE = 'Bantuan & Perlindungan';
 const STATUSES = ['Diterima', 'Ditelaah', 'Ditindaklanjuti', 'Selesai', 'Belum Dapat Direalisasikan'];
@@ -394,7 +394,7 @@ function openDetail(id) {
         <h2 class="text-xl font-extrabold leading-snug">${esc(x.title)}</h2>
         <div class="grid grid-cols-2 gap-2 text-xs p-3.5 rounded-2xl bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900">
             <div><span class="block text-slate-500 text-[11px]">Pelapor</span><strong>${x.anonymous ? 'Anonim' : esc(x.authorName)}</strong></div>
-            <div><span class="block text-slate-500 text-[11px]">${x.channel === 'Siswa' ? 'Kelas' : 'Unit / jabatan'}</span><strong>${esc(x.unit || '—')}</strong></div>
+            <div><span class="block text-slate-500 text-[11px]">${x.channel === 'Siswa' ? 'Kelas' : x.channel === 'Orang Tua / Wali' ? 'Anak / kelas' : 'Unit / jabatan / peran'}</span><strong>${esc(x.unit || '—')}</strong></div>
             <div><span class="block text-slate-500 text-[11px]">Kontak</span><strong class="font-mono">${esc(x.authorContact || '—')}</strong></div>
             <div><span class="block text-slate-500 text-[11px]">Ingin ditanggapi melalui</span><strong>${esc(x.responsePref)}</strong></div>
             <div><span class="block text-slate-500 text-[11px]">Lokasi</span><strong>${esc(x.location || '—')}</strong></div>
